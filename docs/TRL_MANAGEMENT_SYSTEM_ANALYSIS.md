@@ -322,6 +322,17 @@ generation.
 The report dependencies are `matplotlib`, `python-docx`, and `reportlab`. Launch the
 local application with `run.bat` or `python server.py`.
 
+### GitHub Pages static demo
+
+The `site` directory is deployed to the GitHub Pages project site by
+`.github/workflows/pages.yml`. The static demo loads the same 132-criterion master and
+checks its SHA-256 checksum in the browser. Project details and demo progress are
+stored in the visitor's browser only.
+
+GitHub Pages does not run the Python API or SQLite database. The static demo does not
+upload evidence, provide shared or cross-device records, or generate Word/PDF reports.
+No local project database or password configuration is included in the Pages artifact.
+
 ## Existing formulas and relationships
 
 ### Requirement satisfaction

@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browser-only TRL 1–9 assessment demo.">
+  <meta name="color-scheme" content="light">
+  <title>TRL Manager | Static Demo</title>
+  <style>
+    :root{font-family:Segoe UI,Arial,sans-serif;color:#172b4d;background:#f4f7fa;font-synthesis:none;text-rendering:optimizeLegibility;--ink:#172b4d;--muted:#667085;--line:#e4e9ef;--teal:#176b87;--green:#147d54;--amber:#8a4b00;--red:#b42318}
+    *{box-sizing:border-box}body{margin:0}header{background:#102a43;color:#fff;padding:18px max(20px,calc((100vw - 1440px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:750;letter-spacing:.04em}.tag{border:1px solid #ffffff50;border-radius:20px;padding:5px 10px;font-size:12px}
+    main{max-width:1440px;margin:auto;padding:26px 22px 50px}.notice{border:1px solid #bad8e3;background:#eff8fb;border-radius:10px;padding:13px 15px;margin-bottom:20px;color:#234957}.notice strong{display:block;margin-bottom:3px}.notice p{margin:0;font-size:13px}
+    .page-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:20px}.page-head h1{font-size:26px;margin:0}.page-head p{margin:5px 0;color:var(--muted)}.actions{display:flex;gap:8px;flex-wrap:wrap}
+    .btn{border:1px solid #cbd5df;border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-weight:650;padding:8px 12px;cursor:pointer}.btn:hover{background:#f8fafc}.btn.primary{background:var(--teal);border-color:var(--teal);color:white}.btn.danger{color:var(--red)}
+    .grid{display:grid;gap:14px}.kpis{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:16px}.card{background:white;border:1px solid var(--line);border-radius:12px;box-shadow:0 6px 20px #102a4309}.kpi{padding:16px}.kpi-label{font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.04em}.kpi-value{font-size:25px;font-weight:750;margin:7px 0}.kpi-note{font-size:12px;color:var(--muted)}
+    .columns{grid-template-columns:minmax(0,1.4fr) minmax(270px,.8fr);margin-bottom:16px}.panel{padding:18px}.panel h2{font-size:16px;margin:0}.sub{color:var(--muted);font-size:12px;margin:4px 0 12px}.stage{display:grid;grid-template-columns:52px 1fr 100px;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid #edf0f3}.stage:last-child{border:0}.stage-name{font-weight:700}.stage-desc{font-size:11px;color:var(--muted)}.bar{height:7px;background:#e9eef2;border-radius:9px;overflow:hidden;margin:5px 0}.bar span{display:block;height:100%;background:#25a18e}.gate{text-align:right;font-size:11px;font-weight:700}.ready{color:var(--green)}.blocked{color:var(--amber)}
+    .field-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field{display:grid;gap:4px}.field label{font-size:11px;color:var(--muted);font-weight:650}.input,.select{width:100%;padding:8px;border:1px solid #cbd5df;border-radius:7px;background:white;color:var(--ink);font:inherit}.project-actions{grid-column:1/-1;display:flex;justify-content:flex-end;gap:8px;margin-top:3px}
+    .toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0}.toolbar .search{flex:1;min-width:190px}.table-wrap{overflow:auto}.table{width:100%;border-collapse:collapse;min-width:1120px}.table th{font-size:10px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);background:#f8fafc;text-align:left;padding:10px;border-bottom:1px solid var(--line);position:sticky;top:0}.table td{padding:9px 10px;border-bottom:1px solid #edf0f3;vertical-align:top;font-size:12px}.table tbody tr:hover{background:#fbfdff}.table input,.table select{accent-color:var(--teal)}.table select{min-width:110px;padding:5px;border:1px solid #d5dce5;border-radius:6px;background:#fff;color:var(--ink)}.mono{font-family:Consolas,monospace}.pill{display:inline-block;padding:3px 7px;border-radius:12px;background:#eef2f6;font-weight:650;font-size:10px;white-space:nowrap}.pill.good{color:var(--green);background:#e8f7f2}.pill.warn{color:var(--amber);background:#fff4df}.pill.bad{color:var(--red);background:#fdecea}.muted{color:var(--muted)}.small{font-size:11px}
+    .error{display:none;border:1px solid #f1b6b1;background:#fff5f4;color:#8f241d;border-radius:9px;padding:12px;margin:12px 0}.error.show{display:block}.report-note{margin-top:16px}.report-note p{font-size:13px;color:var(--muted);margin:7px 0 0}.empty{padding:22px;text-align:center;color:var(--muted)}
+    @media(max-width:900px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.columns{grid-template-columns:1fr}}
+    @media(max-width:600px){header{padding:14px 16px}main{padding:19px 12px 35px}.page-head{display:block}.page-head .actions{margin-top:12px}.kpis{gap:8px}.kpi{padding:12px}.kpi-value{font-size:21px}.stage{grid-template-columns:42px 1fr 78px;gap:8px}.field-grid{grid-template-columns:1fr}.project-actions{grid-column:auto}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">TRL MANAGER</div>
+    <span class="tag">GitHub Pages static demo</span>
+  </header>
+  <main>
+    <section class="notice" role="note">
+      <strong>Static demo: your entries stay in this browser</strong>
+      <p>This public site has no Python server or shared database. Project details and demo review inputs are saved only in this browser. Evidence files, Word/PDF reports, imports, and multi-user access are not available here. Do not enter confidential information.</p>
+    </section>
+    <div id="error" class="error" role="alert"></div>
+    <div class="page-head">
+      <div>
+        <h1>TRL readiness overview</h1>
+        <p>132 locked framework criteria across TRL 1–9. Percentages never award a TRL.</p>
+      </div>
+      <div class="actions">
+        <button id="export" class="btn" type="button">Export browser data</button>
+        <button id="reset" class="btn danger" type="button">Reset this browser</button>
+      </div>
+    </div>
+    <section class="grid kpis" aria-label="Project readiness summary">
+      <article class="card kpi"><div class="kpi-label">DECLARED TRL</div><div id="declaredKpi" class="kpi-value">Not declared</div><div class="kpi-note">Manual demo entry</div></article>
+      <article class="card kpi"><div class="kpi-label">EVIDENCE-SUPPORTED TRL</div><div id="supportedKpi" class="kpi-value">TRL 0</div><div class="kpi-note">Cumulative critical gate</div></article>
+      <article class="card kpi"><div class="kpi-label">TARGET TRL</div><div id="targetKpi" class="kpi-value">Not set</div><div class="kpi-note">Planning reference only</div></article>
+      <article class="card kpi"><div class="kpi-label">REQUIREMENTS SATISFIED</div><div id="satisfiedKpi" class="kpi-value">0 / 132</div><div id="completionNote" class="kpi-note">0% complete; not a gate</div></article>
+    </section>
+    <section class="grid columns">
+      <article class="card panel">
+        <h2>Cumulative readiness gates</h2>
+        <p class="sub">A critical criterion is satisfied only when its demo reviewer decision is Met and its demo evidence marker is selected.</p>
+        <div id="gates"></div>
+      </article>
+      <article class="card panel">
+        <h2>Project details</h2>
+        <p class="sub">Saved locally in this browser only.</p>
+        <form id="projectForm" class="field-grid">
+          <div class="field"><label for="projectTitle">Project title</label><input id="projectTitle" class="input" maxlength="120"></div>
+          <div class="field"><label for="projectId">Project ID</label><input id="projectId" class="input" maxlength="60"></div>
+          <div class="field"><label for="declared">Declared TRL</label><select id="declared" class="select"><option value="">Not declared</option></select></div>
+          <div class="field"><label for="target">Target TRL</label><select id="target" class="select"><option value="">Not set</option></select></div>
+          <div class="project-actions"><button class="btn primary" type="submit">Save project</button></div>
+        </form>
+        <div class="report-note">
+          <h2>Reports</h2>
+          <p>Word and PDF generation require the local Python application. Run <span class="mono">run.bat</span> from the repository to use those features.</p>
+        </div>
+      </article>
+    </section>
+    <section class="card panel">
+      <h2>Standard requirements</h2>
+      <p class="sub">Framework fields are read-only. Reviewer and evidence controls below are demo markers, not formal verification or evidence uploads.</p>
+      <div class="toolbar">
+        <input id="search" class="input search" type="search" placeholder="Search requirement ID or criterion" aria-label="Search requirements">
+        <select id="trlFilter" class="select" aria-label="Filter by TRL"><option value="">All TRLs</option></select>
+        <select id="categoryFilter" class="select" aria-label="Filter by category">
+          <option value="">All categories</option><option value="T">Technology</option><option value="M">Management</option><option value="P">Program</option>
+        </select>
+        <select id="criticalFilter" class="select" aria-label="Filter by critical status">
+          <option value="">All criteria</option><option value="Y">Critical only</option><option value="N">Non-critical only</option>
+        </select>
+        <span id="recordCount" class="muted small"></span>
+      </div>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th>Completed</th><th>Requirement ID</th><th>TRL</th><th>Category</th><th>Assessment criterion</th><th>Critical</th><th>Demo reviewer</th><th>Demo verified evidence</th><th>Assessment state</th></tr></thead>
+          <tbody id="requirements"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script>
+    "use strict";
+    const STORAGE_KEY = "trl-manager-static-demo-v1";
+    const CATEGORY = {T:"Technology", M:"Management", P:"Program"};
+    const DEFAULT_STATE = {project:{title:"",projectId:"",declared:"",target:""},progress:{}};
+    let requirements = [];
+    let appData = structuredClone(DEFAULT_STATE);
+
+    function escapeHtml(value) {
+      return String(value ?? "").replace(/[&<>"']/g, character => ({
+        "&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;", "'":"&#39;"
+      }[character]));
+    }
+
+    function canonicalJson(value) {
+      if (Array.isArray(value)) return `[${value.map(canonicalJson).join(",")}]`;
+      if (value && typeof value === "object") {
+        return `{${Object.keys(value).sort().map(key =>
+          `${JSON.stringify(key)}:${canonicalJson(value[key])}`
+        ).join(",")}}`;
+      }
+      return JSON.stringify(value);
+    }
+
+    async function verifyMaster(master) {
+      if (!crypto.subtle || master.version !== 1 || !Array.isArray(master.requirements) ||
+          master.requirements.length !== 132 || !master.sha256) {
+        throw new Error("The standard requirements master is missing or has an invalid shape.");
+      }
+      const payload = {version:master.version,requirements:master.requirements};
+      const bytes = new TextEncoder().encode(canonicalJson(payload));
+      const digest = await crypto.subtle.digest("SHA-256", bytes);
+      const checksum = [...new Uint8Array(digest)]
+        .map(byte => byte.toString(16).padStart(2, "0")).join("").toUpperCase();
+      if (checksum !== master.sha256.toUpperCase()) {
+        throw new Error("The standard requirements master checksum does not match.");
+      }
+      if (new Set(master.requirements.map(item => item.id)).size !== 132) {
+        throw new Error("The standard requirements master contains duplicate IDs.");
+      }
+      return master.requirements;
+    }
+
+    function readLocalData() {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (!saved) return structuredClone(DEFAULT_STATE);
+      const parsed = JSON.parse(saved);
+      if (!parsed || typeof parsed !== "object" || !parsed.project || !parsed.progress) {
+        throw new Error("Saved browser demo data is invalid. Use Reset this browser to start over.");
+      }
+      return {
+        project:{...DEFAULT_STATE.project,...parsed.project},
+        progress:parsed.progress
+      };
+    }
+
+    function saveLocalData() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appData));
+        showError("");
+      } catch (error) {
+        showError(`Could not save browser data: ${error.message}`);
+      }
+    }
+
+    function showError(message) {
+      const element = document.getElementById("error");
+      element.textContent = message;
+      element.classList.toggle("show", Boolean(message));
+    }
+
+    function progressFor(requirement) {
+      return appData.progress[requirement.id] || {
+        completed:false, reviewerDecision:"Pending", verifiedEvidence:false
+      };
+    }
+
+    function assessmentState(requirement) {
+      const progress = progressFor(requirement);
+      if (progress.reviewerDecision === "N/A") return "NOT APPLICABLE";
+      if (progress.reviewerDecision === "Not Met") return "NOT MET";
+      if (progress.reviewerDecision === "Met" && progress.verifiedEvidence) return "SATISFIED";
+      if (progress.completed && !progress.verifiedEvidence) return "COMPLETED - NEEDS VERIFIED EVIDENCE";
+      if (progress.reviewerDecision === "Met") return "MET - NEEDS VERIFIED EVIDENCE";
+      return "OPEN";
+    }
+
+    function calculateGates() {
+      let cumulativeReady = true;
+      return Array.from({length:9}, (_, index) => {
+        const trl = index + 1;
+        const current = requirements.filter(item => item.trl === trl);
+        const applicable = current.filter(item => progressFor(item).reviewerDecision !== "N/A");
+        const critical = applicable.filter(item => item.critical === "Y");
+        const satisfied = applicable.filter(item => assessmentState(item) === "SATISFIED").length;
+        const criticalOpen = critical.filter(item => assessmentState(item) !== "SATISFIED").length;
+        const levelReady = critical.length > 0 && criticalOpen === 0;
+        cumulativeReady = cumulativeReady && levelReady;
+        return {
+          trl, requirements:applicable.length, satisfied,
+          completion:applicable.length ? Math.round(100 * satisfied / applicable.length) : 0,
+          criticalOpen, cumulativeReady
+        };
+      });
+    }
+
+    function render() {
+      const gates = calculateGates();
+      const satisfied = requirements.filter(item => assessmentState(item) === "SATISFIED").length;
+      const applicable = requirements.filter(item => progressFor(item).reviewerDecision !== "N/A").length;
+      let supported = 0;
+      for (const gate of gates) {
+        if (!gate.cumulativeReady) break;
+        supported = gate.trl;
+      }
+      const declared = appData.project.declared;
+      const target = appData.project.target;
+      document.getElementById("declaredKpi").textContent = declared ? `TRL ${declared}` : "Not declared";
+      document.getElementById("supportedKpi").textContent = `TRL ${supported}`;
+      document.getElementById("targetKpi").textContent = target ? `TRL ${target}` : "Not set";
+      document.getElementById("satisfiedKpi").textContent = `${satisfied} / ${applicable}`;
+      document.getElementById("completionNote").textContent =
+        `${applicable ? Math.round(100 * satisfied / applicable) : 0}% complete; not a gate`;
+      document.getElementById("gates").innerHTML = gates.map(gate => {
+        const status = gate.cumulativeReady ? "Ready for formal review" : "Blocked";
+        const statusClass = gate.cumulativeReady ? "ready" : "blocked";
+        return `<div class="stage"><div class="stage-name">TRL ${gate.trl}</div><div>
+          <div class="stage-desc">${escapeHtml(requirements.find(item => item.trl === gate.trl)?.trl_definition || "")}</div>
+          <div class="bar" aria-label="${gate.completion}% complete"><span style="width:${gate.completion}%"></span></div>
+          <div class="stage-desc">${gate.completion}% complete · ${gate.criticalOpen} critical open</div>
+        </div><div class="gate ${statusClass}">${status}</div></div>`;
+      }).join("");
+      renderRequirements();
+    }
+
+    function renderRequirements() {
+      const query = document.getElementById("search").value.trim().toLowerCase();
+      const trl = document.getElementById("trlFilter").value;
+      const category = document.getElementById("categoryFilter").value;
+      const critical = document.getElementById("criticalFilter").value;
+      const rows = requirements.filter(item =>
+        (!query || `${item.id} ${item.criterion}`.toLowerCase().includes(query)) &&
+        (!trl || String(item.trl) === trl) &&
+        (!category || item.category === category) &&
+        (!critical || item.critical === critical)
+      );
+      document.getElementById("recordCount").textContent = `${rows.length} of ${requirements.length} criteria`;
+      document.getElementById("requirements").innerHTML = rows.map(item => {
+        const progress = progressFor(item);
+        const state = assessmentState(item);
+        const stateClass = state === "SATISFIED" ? "good" :
+          ["NOT MET"].includes(state) ? "bad" :
+          state === "OPEN" || state === "NOT APPLICABLE" ? "" : "warn";
+        return `<tr>
+          <td><input type="checkbox" data-id="${escapeHtml(item.id)}" data-field="completed" aria-label="Mark ${escapeHtml(item.id)} completed" ${progress.completed ? "checked" : ""}></td>
+          <td class="mono">${escapeHtml(item.id)}</td><td>TRL ${item.trl}</td>
+          <td>${escapeHtml(CATEGORY[item.category] || item.category)}</td>
+          <td>${escapeHtml(item.criterion)}<div class="muted small">Evidence required: ${escapeHtml(item.evidence_required)}</div></td>
+          <td>${item.critical === "Y" ? "Yes" : "No"}</td>
+          <td><select data-id="${escapeHtml(item.id)}" data-field="reviewerDecision" aria-label="Demo reviewer decision for ${escapeHtml(item.id)}">
+            ${["Pending","Met","Not Met","N/A"].map(value =>
+              `<option value="${value}" ${progress.reviewerDecision === value ? "selected" : ""}>${value}</option>`
+            ).join("")}
+          </select></td>
+          <td><label class="small"><input type="checkbox" data-id="${escapeHtml(item.id)}" data-field="verifiedEvidence" aria-label="Demo verified evidence marker for ${escapeHtml(item.id)}" ${progress.verifiedEvidence ? "checked" : ""}> Demo marker</label></td>
+          <td><span class="pill ${stateClass}">${escapeHtml(state)}</span></td>
+        </tr>`;
+      }).join("") || `<tr><td class="empty" colspan="9">No matching requirements.</td></tr>`;
+    }
+
+    function saveProject(event) {
+      event.preventDefault();
+      appData.project = {
+        title:document.getElementById("projectTitle").value.trim(),
+        projectId:document.getElementById("projectId").value.trim(),
+        declared:document.getElementById("declared").value,
+        target:document.getElementById("target").value
+      };
+      saveLocalData();
+      render();
+    }
+
+    function exportData() {
+      const blob = new Blob([JSON.stringify({
+        format:"trl-manager-static-demo",
+        version:1,
+        project:appData.project,
+        progress:appData.progress
+      }, null, 2)], {type:"application/json"});
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = "trl-manager-browser-demo.json";
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+    }
+
+    function setProgress(event) {
+      const control = event.target.closest("[data-id][data-field]");
+      if (!control) return;
+      const progress = {...progressFor({id:control.dataset.id})};
+      const field = control.dataset.field;
+      progress[field] = control.type === "checkbox" ? control.checked : control.value;
+      appData.progress[control.dataset.id] = progress;
+      saveLocalData();
+      render();
+    }
+
+    async function start() {
+      try {
+        const response = await fetch("./data/standard_requirements_master.json");
+        if (!response.ok) throw new Error(`Could not load standard requirements (${response.status}).`);
+        requirements = await verifyMaster(await response.json());
+        appData = readLocalData();
+        for (let trl = 1; trl <= 9; trl++) {
+          const option = `<option value="${trl}">TRL ${trl}</option>`;
+          document.getElementById("trlFilter").insertAdjacentHTML("beforeend", option);
+          document.getElementById("declared").insertAdjacentHTML("beforeend", option);
+          document.getElementById("target").insertAdjacentHTML("beforeend", option);
+        }
+        document.getElementById("projectTitle").value = appData.project.title;
+        document.getElementById("projectId").value = appData.project.projectId;
+        document.getElementById("declared").value = appData.project.declared;
+        document.getElementById("target").value = appData.project.target;
+        document.getElementById("projectForm").addEventListener("submit", saveProject);
+        document.getElementById("requirements").addEventListener("change", setProgress);
+        ["search","trlFilter","categoryFilter","criticalFilter"].forEach(id =>
+          document.getElementById(id).addEventListener("input", renderRequirements)
+        );
+        document.getElementById("export").addEventListener("click", exportData);
+        document.getElementById("reset").addEventListener("click", () => {
+          if (!confirm("Clear this browser's saved demo data?")) return;
+          localStorage.removeItem(STORAGE_KEY);
+          appData = structuredClone(DEFAULT_STATE);
+          document.getElementById("projectForm").reset();
+          render();
+        });
+        render();
+      } catch (error) {
+        showError(error.message);
+      }
+    }
+
+    start();
+  </script>
+</body>
+</html>

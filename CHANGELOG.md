@@ -21,6 +21,10 @@ description: Files changed for the TRL 1–9 migration, protections, dashboards,
   generated Python bytecode from version control.
 * `.gitattributes`: Kept Windows batch-file line endings and marked generated documents
   and workbooks as binary assets.
+* `.github/workflows/pages.yml`: Added automatic GitHub Pages deployment for the
+  static demo and its verified requirements master.
+* `site/index.html`: Added a browser-only demo with all 132 standard criteria, local
+  browser storage, cumulative gates, and explicit limits on unavailable backend features.
 
 ### Migration and data
 
@@ -38,7 +42,7 @@ description: Files changed for the TRL 1–9 migration, protections, dashboards,
 ### Documentation and sample outputs
 
 * `docs/TRL_MANAGEMENT_SYSTEM_ANALYSIS.md`: Updated the analysis with the 26-section
-  report structure, standard locks, and live chart/report behavior.
+  report structure, standard locks, live charts, and GitHub Pages demo limitations.
 * `samples/TRL_Assessment_SAMPLE.docx`: Added a clearly labelled sample Word report
   generated from synthetic test data.
 * `samples/TRL_Assessment_SAMPLE.pdf`: Added a clearly labelled sample PDF report
