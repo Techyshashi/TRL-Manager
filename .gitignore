@@ -1,0 +1,8 @@
+config.json
+data/trl_management.db
+backup/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/

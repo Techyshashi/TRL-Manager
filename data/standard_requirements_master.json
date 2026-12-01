@@ -1,0 +1,1194 @@
+{
+  "version": 1,
+  "requirements": [
+    {
+      "id": "R1-01",
+      "trl": 1,
+      "trl_definition": "TRL 1 - Basic principles observed and reported",
+      "category": "T",
+      "criterion": "Paper studies confirm basic principles",
+      "critical": "Y",
+      "evidence_required": "Literature Review, Scientific Papers Confirming Principles"
+    },
+    {
+      "id": "R1-02",
+      "trl": 1,
+      "trl_definition": "TRL 1 - Basic principles observed and reported",
+      "category": "T",
+      "criterion": "Do rough calculations support the concept",
+      "critical": "N",
+      "evidence_required": "Prelim calculations, data"
+    },
+    {
+      "id": "R1-03",
+      "trl": 1,
+      "trl_definition": "TRL 1 - Basic principles observed and reported",
+      "category": "T",
+      "criterion": "Physical laws and assumptions used in new technologies defined",
+      "critical": "N",
+      "evidence_required": "Assumption Documentation, Laws and Principles Applied"
+    },
+    {
+      "id": "R1-04",
+      "trl": 1,
+      "trl_definition": "TRL 1 - Basic principles observed and reported",
+      "category": "P",
+      "criterion": "Initial scientific observations reported in journals / conference proceedings / technical reports",
+      "critical": "N",
+      "evidence_required": "Published Observations and Technical Report"
+    },
+    {
+      "id": "R1-05",
+      "trl": 1,
+      "trl_definition": "TRL 1 - Basic principles observed and reported",
+      "category": "T",
+      "criterion": "Basic scientific principles observed",
+      "critical": "N",
+      "evidence_required": "Scientific Observations and Findings"
+    },
+    {
+      "id": "R1-06",
+      "trl": 1,
+      "trl_definition": "TRL 1 - Basic principles observed and reported",
+      "category": "P",
+      "criterion": "Know who cares about technology, e.g. sponsor, money source",
+      "critical": "Y",
+      "evidence_required": "Stakeholder Identification and Communication Records"
+    },
+    {
+      "id": "R1-07",
+      "trl": 1,
+      "trl_definition": "TRL 1 - Basic principles observed and reported",
+      "category": "T",
+      "criterion": "Research hypothesis formulated",
+      "critical": "Y",
+      "evidence_required": "Hypothesis Formulation Documentation"
+    },
+    {
+      "id": "R1-08",
+      "trl": 1,
+      "trl_definition": "TRL 1 - Basic principles observed and reported",
+      "category": "T",
+      "criterion": "Basic characterization data exists",
+      "critical": "N",
+      "evidence_required": "Characterization Data and Initial Observations"
+    },
+    {
+      "id": "R1-09",
+      "trl": 1,
+      "trl_definition": "TRL 1 - Basic principles observed and reported",
+      "category": "P",
+      "criterion": "Know who will perform research and where it will be done",
+      "critical": "N",
+      "evidence_required": "Research Team and research facility / lab Identification"
+    },
+    {
+      "id": "R2-01",
+      "trl": 2,
+      "trl_definition": "TRL 2 - Technology concept formulated",
+      "category": "P",
+      "criterion": "Customer identified",
+      "critical": "N",
+      "evidence_required": "Customer identification documentation"
+    },
+    {
+      "id": "R2-02",
+      "trl": 2,
+      "trl_definition": "TRL 2 - Technology concept formulated",
+      "category": "T",
+      "criterion": "Potential application(s) for system or component have been identified",
+      "critical": "Y",
+      "evidence_required": "Application identification and feasibility study conducted and record"
+    },
+    {
+      "id": "R2-03",
+      "trl": 2,
+      "trl_definition": "TRL 2 - Technology concept formulated",
+      "category": "T",
+      "criterion": "Paper studies show that application(s) is(are) feasible",
+      "critical": "Y",
+      "evidence_required": "Feasibility Studies and Supporting Research"
+    },
+    {
+      "id": "R2-04",
+      "trl": 2,
+      "trl_definition": "TRL 2 - Technology concept formulated",
+      "category": "P",
+      "criterion": "Know what system / program the technology will support",
+      "critical": "N",
+      "evidence_required": "Identification of relevant system and its documentation"
+    },
+    {
+      "id": "R2-05",
+      "trl": 2,
+      "trl_definition": "TRL 2 - Technology concept formulated",
+      "category": "T",
+      "criterion": "An apparent theoretical or empirical design solution identified",
+      "critical": "Y",
+      "evidence_required": "Design identification and its documentation"
+    },
+    {
+      "id": "R2-06",
+      "trl": 2,
+      "trl_definition": "TRL 2 - Technology concept formulated",
+      "category": "T",
+      "criterion": "Desktop environment",
+      "critical": "N",
+      "evidence_required": "Desktop Environment specifications documentation"
+    },
+    {
+      "id": "R2-07",
+      "trl": 2,
+      "trl_definition": "TRL 2 - Technology concept formulated",
+      "category": "T",
+      "criterion": "Based on shortlisted scientific principles, expected performance predictions of each technological element documented",
+      "critical": "Y",
+      "evidence_required": "Performance Predictions and Documentation"
+    },
+    {
+      "id": "R2-08",
+      "trl": 2,
+      "trl_definition": "TRL 2 - Technology concept formulated",
+      "category": "P",
+      "criterion": "Customer expresses interest in application",
+      "critical": "N",
+      "evidence_required": "Customer Interest and Communication Records"
+    },
+    {
+      "id": "R2-09",
+      "trl": 2,
+      "trl_definition": "TRL 2 - Technology concept formulated",
+      "category": "T",
+      "criterion": "Initial analysis shows what major functions need to be done",
+      "critical": "N",
+      "evidence_required": "Preliminary Function Analysis and Documentation"
+    },
+    {
+      "id": "R2-10",
+      "trl": 2,
+      "trl_definition": "TRL 2 - Technology concept formulated",
+      "category": "P",
+      "criterion": "System architecture defined in terms of major functions to be performed",
+      "critical": "N",
+      "evidence_required": "System Architecture Documentation"
+    },
+    {
+      "id": "R2-11",
+      "trl": 2,
+      "trl_definition": "TRL 2 - Technology concept formulated",
+      "category": "T",
+      "criterion": "Rigorous analytical studies confirm basic principles",
+      "critical": "N",
+      "evidence_required": "Analytical Studies Reports"
+    },
+    {
+      "id": "R2-12",
+      "trl": 2,
+      "trl_definition": "TRL 2 - Technology concept formulated",
+      "category": "P",
+      "criterion": "Analytical studies reported in scientific journals / conference proceedings / technical reports",
+      "critical": "N",
+      "evidence_required": "Analytical Studies Publications and Reports"
+    },
+    {
+      "id": "R2-13",
+      "trl": 2,
+      "trl_definition": "TRL 2 - Technology concept formulated",
+      "category": "T",
+      "criterion": "Individual parts of the technology work (no real attempt at integration)",
+      "critical": "N",
+      "evidence_required": "Individual Component Testing Records"
+    },
+    {
+      "id": "R2-14",
+      "trl": 2,
+      "trl_definition": "TRL 2 - Technology concept formulated",
+      "category": "P",
+      "criterion": "Investment Strategy Sheet (cost, plan)",
+      "critical": "N",
+      "evidence_required": "Sheet containing costing and planning"
+    },
+    {
+      "id": "R2-15",
+      "trl": 2,
+      "trl_definition": "TRL 2 - Technology concept formulated",
+      "category": "P",
+      "criterion": "Know capabilities and limitations of researchers and research facilities",
+      "critical": "N",
+      "evidence_required": "Researcher and Facility Assessment Documentation (resource availability, capacity, scaling)"
+    },
+    {
+      "id": "R2-16",
+      "trl": 2,
+      "trl_definition": "TRL 2 - Technology concept formulated",
+      "category": "T",
+      "criterion": "Know what experiments are required",
+      "critical": "N",
+      "evidence_required": "Experiment details documentation"
+    },
+    {
+      "id": "R2-17",
+      "trl": 2,
+      "trl_definition": "TRL 2 - Technology concept formulated",
+      "category": "P",
+      "criterion": "Qualitative idea of risk areas (cost, schedule, performance)",
+      "critical": "Y",
+      "evidence_required": "Document related to quality assessment and performance measurement"
+    },
+    {
+      "id": "R2-18",
+      "trl": 2,
+      "trl_definition": "TRL 2 - Technology concept formulated",
+      "category": "P",
+      "criterion": "Have rough idea of how to market technology (who is interested, how will they find out)",
+      "critical": "Y",
+      "evidence_required": "Rough Marketing Strategy and Audience Identification"
+    },
+    {
+      "id": "R3-01",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "P",
+      "criterion": "Some key process and safety requirements for developing the technology are identified",
+      "critical": "N",
+      "evidence_required": "Key Process and Safety Requirement Identification"
+    },
+    {
+      "id": "R3-02",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "T",
+      "criterion": "Predictions of elements / components of technology validated by analytical and/or experimental studies",
+      "critical": "Y",
+      "evidence_required": "Predictions Validation Records"
+    },
+    {
+      "id": "R3-03",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "T",
+      "criterion": "Science known to extent that mathematical and/or computer models and simulations are possible",
+      "critical": "N",
+      "evidence_required": "Mathematical / Computer Models and Simulation Plans"
+    },
+    {
+      "id": "R3-04",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "P",
+      "criterion": "Preliminary system performance characteristics and measures have been identified and estimated",
+      "critical": "Y",
+      "evidence_required": "Preliminary System Performance Characteristics Documentation"
+    },
+    {
+      "id": "R3-05",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "M",
+      "criterion": "No system components, just basic laboratory research equipment to verify physical principles",
+      "critical": "N",
+      "evidence_required": "Equipment Verification Records"
+    },
+    {
+      "id": "R3-06",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "T",
+      "criterion": "Laboratory experiments verify feasibility of application",
+      "critical": "Y",
+      "evidence_required": "Feasibility Verification Through Laboratory Experiments and reports"
+    },
+    {
+      "id": "R3-07",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "T",
+      "criterion": "Predictions of elements of technology capability validated by laboratory experiments",
+      "critical": "Y",
+      "evidence_required": "Predictions Validation Through Laboratory Experiments, documented results and reports"
+    },
+    {
+      "id": "R3-08",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "P",
+      "criterion": "Customer representative identified to work with development team",
+      "critical": "N",
+      "evidence_required": "Customer Representative Identification and Communication"
+    },
+    {
+      "id": "R3-09",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "P",
+      "criterion": "Understand Voice of Customer",
+      "critical": "N",
+      "evidence_required": "Document customer feedback or inputs"
+    },
+    {
+      "id": "R3-10",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "T",
+      "criterion": "Cross technology effects (if any) have begun to be identified",
+      "critical": "Y",
+      "evidence_required": "Cross technology effect identification reports"
+    },
+    {
+      "id": "R3-11",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "T",
+      "criterion": "Paper studies indicate that system components ought to work together",
+      "critical": "N",
+      "evidence_required": "Research papers and articles"
+    },
+    {
+      "id": "R3-12",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "T",
+      "criterion": "Performance metrics for the system established",
+      "critical": "Y",
+      "evidence_required": "Performance Metrics Documentation"
+    },
+    {
+      "id": "R3-13",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "P",
+      "criterion": "Scaling studies have been started",
+      "critical": "Y",
+      "evidence_required": "Documentation of scaling of technology"
+    },
+    {
+      "id": "R3-14",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "M",
+      "criterion": "Current manufacturability concepts assessed",
+      "critical": "N",
+      "evidence_required": "Manufacturability Assessment Record and documentation"
+    },
+    {
+      "id": "R3-15",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "M",
+      "criterion": "Sources of key components for laboratory testing of system identified",
+      "critical": "N",
+      "evidence_required": "Identification of Key Component Sourcing documented"
+    },
+    {
+      "id": "R3-16",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "T",
+      "criterion": "Scientific feasibility fully demonstrated",
+      "critical": "N",
+      "evidence_required": "Demonstration result and reports"
+    },
+    {
+      "id": "R3-17",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "T",
+      "criterion": "Analysis of present state of the art shows that technology fills a need",
+      "critical": "N",
+      "evidence_required": "Documentation of technology fit for purpose"
+    },
+    {
+      "id": "R3-18",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "P",
+      "criterion": "Risk mitigation strategies identified",
+      "critical": "N",
+      "evidence_required": "Risk management plan and strategy documented"
+    },
+    {
+      "id": "R3-19",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "P",
+      "criterion": "Rudimentary best value analysis performed, not including cost factors",
+      "critical": "N",
+      "evidence_required": "Best Value Analysis Records"
+    },
+    {
+      "id": "R3-20",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "T",
+      "criterion": "The individual components have been tested at a laboratory scale",
+      "critical": "Y",
+      "evidence_required": "Testing of components and their results"
+    },
+    {
+      "id": "R3-21",
+      "trl": 3,
+      "trl_definition": "TRL 3 - Experimental proof of concept",
+      "category": "T",
+      "criterion": "Overall system requirements for end user's application are known",
+      "critical": "Y",
+      "evidence_required": "System Requirements Documentation"
+    },
+    {
+      "id": "R4-01",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "T",
+      "criterion": "Cross technology issues (if any) have been fully identified",
+      "critical": "N",
+      "evidence_required": "Cross-Technology Issue Identification Documentation"
+    },
+    {
+      "id": "R4-02",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "M",
+      "criterion": "Laboratory components tested are surrogates for system components",
+      "critical": "N",
+      "evidence_required": "Laboratory Component Testing Documentation and reports"
+    },
+    {
+      "id": "R4-03",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "M",
+      "criterion": "Piece parts and components in a pre-production form exist",
+      "critical": "Y",
+      "evidence_required": "Pre-Production Component Documentation"
+    },
+    {
+      "id": "R4-04",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "T",
+      "criterion": "Modelling and simulation used to simulate some components and interfaces between components",
+      "critical": "Y",
+      "evidence_required": "Simulation reports, interface compatibility report"
+    },
+    {
+      "id": "R4-05",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "P",
+      "criterion": "System performance metrics have been established and subsystem / component requirements derived from system metrics",
+      "critical": "Y",
+      "evidence_required": "Performance Metric Documentation and list of components"
+    },
+    {
+      "id": "R4-06",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "M",
+      "criterion": "Available components assembled into system breadboard",
+      "critical": "Y",
+      "evidence_required": "System Breadboard Assembly Documentation"
+    },
+    {
+      "id": "R4-07",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "T",
+      "criterion": "Laboratory experiments with available components show that they work together",
+      "critical": "Y",
+      "evidence_required": "Lab experiment reports"
+    },
+    {
+      "id": "R4-08",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "T",
+      "criterion": "Analysis completed to establish component compatibility",
+      "critical": "N",
+      "evidence_required": "Component compatibility report (version compatibility, dependencies, potential conflicts)"
+    },
+    {
+      "id": "R4-09",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "P",
+      "criterion": "Science & Technology exit criteria established (understood, documented and agreed upon by sponsor)",
+      "critical": "N",
+      "evidence_required": "Exit criteria documents agreed with sponsor"
+    },
+    {
+      "id": "R4-10",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "T",
+      "criterion": "Technology demonstrates basic functionality in simplified / simulated environment",
+      "critical": "Y",
+      "evidence_required": "Basic Functionality Demonstration Reports"
+    },
+    {
+      "id": "R4-11",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "M",
+      "criterion": "Scalable technology prototypes have been produced",
+      "critical": "N",
+      "evidence_required": "Scalable Prototype Documentation"
+    },
+    {
+      "id": "R4-12",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "P",
+      "criterion": "Draft conceptual designs have been documented",
+      "critical": "N",
+      "evidence_required": "Conceptual Design Documentation"
+    },
+    {
+      "id": "R4-13",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "M",
+      "criterion": "Design techniques identified / defined to where small applications may be analyzed / simulated",
+      "critical": "N",
+      "evidence_required": "Design Technique Documentation"
+    },
+    {
+      "id": "R4-14",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "P",
+      "criterion": "Initial cost drivers identified",
+      "critical": "N",
+      "evidence_required": "Cost documents and drivers of cost"
+    },
+    {
+      "id": "R4-15",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "M",
+      "criterion": "Integration studies have been started",
+      "critical": "N",
+      "evidence_required": "Report on study conducted on integration of components"
+    },
+    {
+      "id": "R4-16",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "M",
+      "criterion": "Key manufacturing processes identified and assessed in laboratory",
+      "critical": "Y",
+      "evidence_required": "Manufacturing process assessment report"
+    },
+    {
+      "id": "R4-17",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "P",
+      "criterion": "Scaling documents and diagrams of technology have been completed",
+      "critical": "N",
+      "evidence_required": "Reports and documents related to scaling"
+    },
+    {
+      "id": "R4-18",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "T",
+      "criterion": "Low fidelity technology system integration and engineering completed in a lab environment",
+      "critical": "Y",
+      "evidence_required": "Simplified overview of the integration between different components or systems"
+    },
+    {
+      "id": "R4-19",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "M",
+      "criterion": "Mitigation strategies identified to address manufacturability / producibility shortfalls",
+      "critical": "N",
+      "evidence_required": "Mitigation Strategy Documentation"
+    },
+    {
+      "id": "R4-20",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "P",
+      "criterion": "Integrated Product Team (IPT) formally established with charter",
+      "critical": "N",
+      "evidence_required": "IPT charter document"
+    },
+    {
+      "id": "R4-21",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "P",
+      "criterion": "Preliminary Failure Mode and Effects Analysis (FMEA) or Risk Waterfall analysis performed",
+      "critical": "Y",
+      "evidence_required": "Risk analysis report"
+    },
+    {
+      "id": "R4-22",
+      "trl": 4,
+      "trl_definition": "TRL 4 - Component and/or system validation in lab",
+      "category": "P",
+      "criterion": "Technology availability dates established",
+      "critical": "N",
+      "evidence_required": "Technology availability documents"
+    },
+    {
+      "id": "R5-01",
+      "trl": 5,
+      "trl_definition": "TRL 5 - Laboratory scale, similar system validation in relevant environment",
+      "category": "T",
+      "criterion": "Cross technology effects (if any) identified and established through analysis",
+      "critical": "N",
+      "evidence_required": "Cross technology effect identification, establishment documents and reports"
+    },
+    {
+      "id": "R5-02",
+      "trl": 5,
+      "trl_definition": "TRL 5 - Laboratory scale, similar system validation in relevant environment",
+      "category": "M",
+      "criterion": "Pre-production hardware available",
+      "critical": "N",
+      "evidence_required": "Pre-production Hardware Availability Documentation"
+    },
+    {
+      "id": "R5-03",
+      "trl": 5,
+      "trl_definition": "TRL 5 - Laboratory scale, similar system validation in relevant environment",
+      "category": "M",
+      "criterion": "Trade studies and lab experiments define key manufacturing processes",
+      "critical": "N",
+      "evidence_required": "Trade Study and Experiment Documentation"
+    },
+    {
+      "id": "R5-04",
+      "trl": 5,
+      "trl_definition": "TRL 5 - Laboratory scale, similar system validation in relevant environment",
+      "category": "T",
+      "criterion": "Interfaces between components / subsystems are realistic (breadboard with realistic interfaces)",
+      "critical": "Y",
+      "evidence_required": "Interface Realism Documentation"
+    },
+    {
+      "id": "R5-05",
+      "trl": 5,
+      "trl_definition": "TRL 5 - Laboratory scale, similar system validation in relevant environment",
+      "category": "M",
+      "criterion": "Tooling and machines demonstrated in lab",
+      "critical": "N",
+      "evidence_required": "Tooling and Machine Demonstration Documentation"
+    },
+    {
+      "id": "R5-06",
+      "trl": 5,
+      "trl_definition": "TRL 5 - Laboratory scale, similar system validation in relevant environment",
+      "category": "T",
+      "criterion": "High fidelity lab integration of system completed and lab scale prototype created; ready for test in realistic / simulated environments",
+      "critical": "Y",
+      "evidence_required": "High-Fidelity Lab Integration Documentation"
+    },
+    {
+      "id": "R5-07",
+      "trl": 5,
+      "trl_definition": "TRL 5 - Laboratory scale, similar system validation in relevant environment",
+      "category": "P",
+      "criterion": "Form, fit, and function for application addressed in conjunction with end user development staff",
+      "critical": "N",
+      "evidence_required": "Form, fit and function documents agreed with end user"
+    },
+    {
+      "id": "R5-08",
+      "trl": 5,
+      "trl_definition": "TRL 5 - Laboratory scale, similar system validation in relevant environment",
+      "category": "T",
+      "criterion": "Fidelity of system mock-up improves from breadboard to brassboard",
+      "critical": "N",
+      "evidence_required": "Mock-Up Fidelity Improvement Documentation"
+    },
+    {
+      "id": "R5-09",
+      "trl": 5,
+      "trl_definition": "TRL 5 - Laboratory scale, similar system validation in relevant environment",
+      "category": "M",
+      "criterion": "Quality and reliability considered, but target levels not yet established",
+      "critical": "N",
+      "evidence_required": "Quality and Reliability Assessment"
+    },
+    {
+      "id": "R5-10",
+      "trl": 5,
+      "trl_definition": "TRL 5 - Laboratory scale, similar system validation in relevant environment",
+      "category": "M",
+      "criterion": "Initial assessment of assembly needs performed",
+      "critical": "Y",
+      "evidence_required": "Assembly need assessment"
+    },
+    {
+      "id": "R5-11",
+      "trl": 5,
+      "trl_definition": "TRL 5 - Laboratory scale, similar system validation in relevant environment",
+      "category": "P",
+      "criterion": "Draft Systems Engineering Master Plan (SEMP) addresses integration, test & evaluation, mechanical and electrical interfaces, and final performance",
+      "critical": "N",
+      "evidence_required": "Master plan document (draft SEMP)"
+    },
+    {
+      "id": "R5-12",
+      "trl": 5,
+      "trl_definition": "TRL 5 - Laboratory scale, similar system validation in relevant environment",
+      "category": "P",
+      "criterion": "Draft Test & Evaluation Master Plan (TEMP) completed",
+      "critical": "N",
+      "evidence_required": "Draft TEMP document"
+    },
+    {
+      "id": "R5-13",
+      "trl": 5,
+      "trl_definition": "TRL 5 - Laboratory scale, similar system validation in relevant environment",
+      "category": "P",
+      "criterion": "Value analysis includes life-cycle cost analysis",
+      "critical": "Y",
+      "evidence_required": "Value Analysis with Life-Cycle Cost Documentation"
+    },
+    {
+      "id": "R6-01",
+      "trl": 6,
+      "trl_definition": "TRL 6 - Engineering/pilot-scale prototype demonstrated in relevant environment",
+      "category": "T",
+      "criterion": "Cross technology issue measurement and performance characteristic validations completed",
+      "critical": "Y",
+      "evidence_required": "Cross Technology Issue Measurement and Validation Documentation"
+    },
+    {
+      "id": "R6-02",
+      "trl": 6,
+      "trl_definition": "TRL 6 - Engineering/pilot-scale prototype demonstrated in relevant environment",
+      "category": "M",
+      "criterion": "Quality and reliability levels on manufacturing established",
+      "critical": "N",
+      "evidence_required": "Standard quality documentation"
+    },
+    {
+      "id": "R6-03",
+      "trl": 6,
+      "trl_definition": "TRL 6 - Engineering/pilot-scale prototype demonstrated in relevant environment",
+      "category": "T",
+      "criterion": "Operating environment for eventual system known",
+      "critical": "Y",
+      "evidence_required": "Operating environment and reliability document"
+    },
+    {
+      "id": "R6-04",
+      "trl": 6,
+      "trl_definition": "TRL 6 - Engineering/pilot-scale prototype demonstrated in relevant environment",
+      "category": "P",
+      "criterion": "Collection of actual maintainability, reliability, and supportability data has been started",
+      "critical": "N",
+      "evidence_required": "Data collection for maintenance and reliability"
+    },
+    {
+      "id": "R6-05",
+      "trl": 6,
+      "trl_definition": "TRL 6 - Engineering/pilot-scale prototype demonstrated in relevant environment",
+      "category": "M",
+      "criterion": "Investment needs for process and tooling determined",
+      "critical": "N",
+      "evidence_required": "Investment needs documentation"
+    },
+    {
+      "id": "R6-06",
+      "trl": 6,
+      "trl_definition": "TRL 6 - Engineering/pilot-scale prototype demonstrated in relevant environment",
+      "category": "P",
+      "criterion": "Final Test & Evaluation Master Plan (TEMP)",
+      "critical": "N",
+      "evidence_required": "Final Test and Evaluation Master Plan document"
+    },
+    {
+      "id": "R6-07",
+      "trl": 6,
+      "trl_definition": "TRL 6 - Engineering/pilot-scale prototype demonstrated in relevant environment",
+      "category": "T",
+      "criterion": "Representative model / prototype tested in high-fidelity lab / simulated operational environment",
+      "critical": "Y",
+      "evidence_required": "Representative model / prototype test document"
+    },
+    {
+      "id": "R6-08",
+      "trl": 6,
+      "trl_definition": "TRL 6 - Engineering/pilot-scale prototype demonstrated in relevant environment",
+      "category": "T",
+      "criterion": "Realistic environment outside the lab, but not the eventual operating environment",
+      "critical": "Y",
+      "evidence_required": "Realistic environment testing documentation"
+    },
+    {
+      "id": "R6-09",
+      "trl": 6,
+      "trl_definition": "TRL 6 - Engineering/pilot-scale prototype demonstrated in relevant environment",
+      "category": "P",
+      "criterion": "Final Systems Engineering Master Plan (SEMP)",
+      "critical": "N",
+      "evidence_required": "Final SEMP document"
+    },
+    {
+      "id": "R6-10",
+      "trl": 6,
+      "trl_definition": "TRL 6 - Engineering/pilot-scale prototype demonstrated in relevant environment",
+      "category": "M",
+      "criterion": "Critical manufacturing processes prototyped",
+      "critical": "Y",
+      "evidence_required": "Critical manufacturing process (CMP) documentation"
+    },
+    {
+      "id": "R6-11",
+      "trl": 6,
+      "trl_definition": "TRL 6 - Engineering/pilot-scale prototype demonstrated in relevant environment",
+      "category": "P",
+      "criterion": "Technology Transition Agreement has been coordinated and approved by end user",
+      "critical": "Y",
+      "evidence_required": "Architecture, functional and non-functional requirements, hardware and software specifications, security, testing, deployment and maintenance guidelines"
+    },
+    {
+      "id": "R6-12",
+      "trl": 6,
+      "trl_definition": "TRL 6 - Engineering/pilot-scale prototype demonstrated in relevant environment",
+      "category": "P",
+      "criterion": "Technology system specification complete",
+      "critical": "Y",
+      "evidence_required": "Technology system specification report"
+    },
+    {
+      "id": "R6-13",
+      "trl": 6,
+      "trl_definition": "TRL 6 - Engineering/pilot-scale prototype demonstrated in relevant environment",
+      "category": "P",
+      "criterion": "Final Technical Report",
+      "critical": "Y",
+      "evidence_required": "Final technical report"
+    },
+    {
+      "id": "R6-14",
+      "trl": 6,
+      "trl_definition": "TRL 6 - Engineering/pilot-scale prototype demonstrated in relevant environment",
+      "category": "M",
+      "criterion": "Production issues have been identified and major ones have been resolved",
+      "critical": "Y",
+      "evidence_required": "Production Issue Identification and Resolution Documentation"
+    },
+    {
+      "id": "R6-15",
+      "trl": 6,
+      "trl_definition": "TRL 6 - Engineering/pilot-scale prototype demonstrated in relevant environment",
+      "category": "M",
+      "criterion": "Production demonstrations are complete",
+      "critical": "N",
+      "evidence_required": "Production Demonstration Documentation"
+    },
+    {
+      "id": "R6-16",
+      "trl": 6,
+      "trl_definition": "TRL 6 - Engineering/pilot-scale prototype demonstrated in relevant environment",
+      "category": "T",
+      "criterion": "Engineering feasibility fully demonstrated",
+      "critical": "Y",
+      "evidence_required": "Engineering feasibility assessment and testing report"
+    },
+    {
+      "id": "R6-17",
+      "trl": 6,
+      "trl_definition": "TRL 6 - Engineering/pilot-scale prototype demonstrated in relevant environment",
+      "category": "P",
+      "criterion": "Final Transition Plan with Business Case",
+      "critical": "Y",
+      "evidence_required": "Strategy and justification for transitioning the project or system to its final operational state"
+    },
+    {
+      "id": "R7-01",
+      "trl": 7,
+      "trl_definition": "TRL 7 - Full scale system prototype demonstration in operational environment",
+      "category": "M",
+      "criterion": "Materials and manufacturing process and procedures initially demonstrated",
+      "critical": "Y",
+      "evidence_required": "Procedures and outcomes of testing and validating materials and manufacturing processes for the product"
+    },
+    {
+      "id": "R7-02",
+      "trl": 7,
+      "trl_definition": "TRL 7 - Full scale system prototype demonstration in operational environment",
+      "category": "T",
+      "criterion": "Technology or system tested in relevant operational environment, but not the eventual platform (e.g. test-bed aircraft)",
+      "critical": "Y",
+      "evidence_required": "Procedures and results of testing the system or product in its intended operational environment"
+    },
+    {
+      "id": "R7-03",
+      "trl": 7,
+      "trl_definition": "TRL 7 - Full scale system prototype demonstration in operational environment",
+      "category": "M",
+      "criterion": "Materials, processes, methods, and design techniques are moderately developed and verified",
+      "critical": "Y",
+      "evidence_required": "Documentation on Moderately Developed Materials, Processes, Methods, and Design Techniques"
+    },
+    {
+      "id": "R7-04",
+      "trl": 7,
+      "trl_definition": "TRL 7 - Full scale system prototype demonstration in operational environment",
+      "category": "M",
+      "criterion": "Pre-production hardware is available; quantities may be limited",
+      "critical": "N",
+      "evidence_required": "Document confirming availability of hardware components before the production phase begins"
+    },
+    {
+      "id": "R7-05",
+      "trl": 7,
+      "trl_definition": "TRL 7 - Full scale system prototype demonstration in operational environment",
+      "category": "T",
+      "criterion": "Components are representative of production components",
+      "critical": "Y",
+      "evidence_required": "Report on how selected components represent the characteristics and performance of the larger system"
+    },
+    {
+      "id": "R7-06",
+      "trl": 7,
+      "trl_definition": "TRL 7 - Full scale system prototype demonstration in operational environment",
+      "category": "M",
+      "criterion": "Production planning is complete",
+      "critical": "N",
+      "evidence_required": "Strategies, schedules and processes for manufacturing, including resource allocation, timelines and quality control measures"
+    },
+    {
+      "id": "R7-07",
+      "trl": 7,
+      "trl_definition": "TRL 7 - Full scale system prototype demonstration in operational environment",
+      "category": "T",
+      "criterion": "Most functionality available for demonstration in simulated operational environment",
+      "critical": "N",
+      "evidence_required": "Report on availability and performance of the system or component tested in a simulated operational setting"
+    },
+    {
+      "id": "R7-08",
+      "trl": 7,
+      "trl_definition": "TRL 7 - Full scale system prototype demonstration in operational environment",
+      "category": "M",
+      "criterion": "Prototype improves to pre-production quality",
+      "critical": "N",
+      "evidence_required": "Report on measures and strategies implemented to enhance quality before full-scale production"
+    },
+    {
+      "id": "R7-09",
+      "trl": 7,
+      "trl_definition": "TRL 7 - Full scale system prototype demonstration in operational environment",
+      "category": "T",
+      "criterion": "Fully integrated prototype demonstrated in actual or simulated operational environment",
+      "critical": "Y",
+      "evidence_required": "Records of procedures, results and evaluations of the fully integrated prototype in a real-world context"
+    },
+    {
+      "id": "R7-10",
+      "trl": 7,
+      "trl_definition": "TRL 7 - Full scale system prototype demonstration in operational environment",
+      "category": "T",
+      "criterion": "System prototype successfully tested in a field environment",
+      "critical": "N",
+      "evidence_required": "Records of procedures, observations and outcomes of testing the system in its intended field"
+    },
+    {
+      "id": "R7-11",
+      "trl": 7,
+      "trl_definition": "TRL 7 - Full scale system prototype demonstration in operational environment",
+      "category": "M",
+      "criterion": "Ready for Low Rate Initial Production (LRIP)",
+      "critical": "N",
+      "evidence_required": "LRIP readiness assessment (quality, reliability and cost-effectiveness)"
+    },
+    {
+      "id": "R7-12",
+      "trl": 7,
+      "trl_definition": "TRL 7 - Full scale system prototype demonstration in operational environment",
+      "category": "P",
+      "criterion": "Safety / adverse effects issues have been identified and mitigated",
+      "critical": "Y",
+      "evidence_required": "Compilation of potential hazards, safety measures and adverse effects, for regulatory compliance and risk management"
+    },
+    {
+      "id": "R8-01",
+      "trl": 8,
+      "trl_definition": "TRL 8 - System complete and qualified through test and demonstration",
+      "category": "M",
+      "criterion": "Cost estimates <125% of cost goals (e.g. design-to-cost goals met for LRIP)",
+      "critical": "N",
+      "evidence_required": "Cost calculations and explanations: itemized expenses, labour, materials and overhead"
+    },
+    {
+      "id": "R8-02",
+      "trl": 8,
+      "trl_definition": "TRL 8 - System complete and qualified through test and demonstration",
+      "category": "T",
+      "criterion": "Technology / system form, fit, and function has been demonstrated in operational environment",
+      "critical": "Y",
+      "evidence_required": "Form, fit and function demonstration documentation"
+    },
+    {
+      "id": "R8-03",
+      "trl": 8,
+      "trl_definition": "TRL 8 - System complete and qualified through test and demonstration",
+      "category": "P",
+      "criterion": "Most training documentation completed and under configuration control",
+      "critical": "N",
+      "evidence_required": "Training materials, records and procedures under configuration control"
+    },
+    {
+      "id": "R8-04",
+      "trl": 8,
+      "trl_definition": "TRL 8 - System complete and qualified through test and demonstration",
+      "category": "P",
+      "criterion": "Most maintenance documentation completed and under configuration control",
+      "critical": "N",
+      "evidence_required": "Maintenance Documentation Control"
+    },
+    {
+      "id": "R8-05",
+      "trl": 8,
+      "trl_definition": "TRL 8 - System complete and qualified through test and demonstration",
+      "category": "M",
+      "criterion": "Manufacturing processes demonstrate acceptable yield and producibility levels",
+      "critical": "Y",
+      "evidence_required": "Manufacturing Process Documentation"
+    },
+    {
+      "id": "R8-06",
+      "trl": 8,
+      "trl_definition": "TRL 8 - System complete and qualified through test and demonstration",
+      "category": "T",
+      "criterion": "All functionality demonstrated in simulated operational environment",
+      "critical": "Y",
+      "evidence_required": "Records of procedures, results and findings of demonstrating all functionality in a simulated operational setting"
+    },
+    {
+      "id": "R8-07",
+      "trl": 8,
+      "trl_definition": "TRL 8 - System complete and qualified through test and demonstration",
+      "category": "M",
+      "criterion": "All materials are in production and readily available",
+      "critical": "Y",
+      "evidence_required": "Availability of Materials Documentation"
+    },
+    {
+      "id": "R8-08",
+      "trl": 8,
+      "trl_definition": "TRL 8 - System complete and qualified through test and demonstration",
+      "category": "T",
+      "criterion": "System qualified through test and evaluation on actual platform (DT&E completed); system meets specifications",
+      "critical": "Y",
+      "evidence_required": "System Qualification Documentation: test protocols, test results, inspection reports, validation procedures and compliance records"
+    },
+    {
+      "id": "R8-09",
+      "trl": 8,
+      "trl_definition": "TRL 8 - System complete and qualified through test and demonstration",
+      "category": "M",
+      "criterion": "Ready for Full Rate Production",
+      "critical": "N",
+      "evidence_required": "Full Rate Production readiness assessment (quality, reliability, cost-efficiency and capacity)"
+    },
+    {
+      "id": "R9-01",
+      "trl": 9,
+      "trl_definition": "TRL 9 - Actual system proven in operational environment over full range of expected conditions",
+      "category": "T",
+      "criterion": "System / technology functions as defined in Operational Concept document",
+      "critical": "Y",
+      "evidence_required": "Record of the system in alignment with its operational concept, requirements, goals and specifications"
+    },
+    {
+      "id": "R9-02",
+      "trl": 9,
+      "trl_definition": "TRL 9 - Actual system proven in operational environment over full range of expected conditions",
+      "category": "M",
+      "criterion": "Cost estimates <110% of cost goals or meet cost goals (e.g. design-to-cost goals met)",
+      "critical": "N",
+      "evidence_required": "Cost Estimate Compliance Documentation: estimates, budget allocations, financial reports and cost control evidence"
+    },
+    {
+      "id": "R9-03",
+      "trl": 9,
+      "trl_definition": "TRL 9 - Actual system proven in operational environment over full range of expected conditions",
+      "category": "M",
+      "criterion": "Affordability issues built into initial production and evolutionary acquisition milestones",
+      "critical": "N",
+      "evidence_required": "Affordability Integration Documentation: strategies, analyses, cost-benefit assessments and cost-saving measures"
+    },
+    {
+      "id": "R9-04",
+      "trl": 9,
+      "trl_definition": "TRL 9 - Actual system proven in operational environment over full range of expected conditions",
+      "category": "M",
+      "criterion": "Design stable, few or no design changes",
+      "critical": "Y",
+      "evidence_required": "Documentation of design stability and change history"
+    },
+    {
+      "id": "R9-05",
+      "trl": 9,
+      "trl_definition": "TRL 9 - Actual system proven in operational environment over full range of expected conditions",
+      "category": "T",
+      "criterion": "System has been installed and deployed in intended operational environment",
+      "critical": "Y",
+      "evidence_required": "Deployment instructions and records: steps, configurations and considerations for transition to operational use"
+    },
+    {
+      "id": "R9-06",
+      "trl": 9,
+      "trl_definition": "TRL 9 - Actual system proven in operational environment over full range of expected conditions",
+      "category": "T",
+      "criterion": "Actual system fully demonstrated",
+      "critical": "Y",
+      "evidence_required": "Comprehensive record of procedures, results and findings of a complete demonstration of system functionality and performance"
+    },
+    {
+      "id": "R9-07",
+      "trl": 9,
+      "trl_definition": "TRL 9 - Actual system proven in operational environment over full range of expected conditions",
+      "category": "P",
+      "criterion": "Training plan has been implemented",
+      "critical": "N",
+      "evidence_required": "Records of training plan execution (programs, workshops, courses delivered)"
+    },
+    {
+      "id": "R9-08",
+      "trl": 9,
+      "trl_definition": "TRL 9 - Actual system proven in operational environment over full range of expected conditions",
+      "category": "T",
+      "criterion": "Operational Test and Evaluation (OT&E) completed",
+      "critical": "Y",
+      "evidence_required": "OT&E test plans, results, findings, recommendations and corrective actions"
+    },
+    {
+      "id": "R9-09",
+      "trl": 9,
+      "trl_definition": "TRL 9 - Actual system proven in operational environment over full range of expected conditions",
+      "category": "M",
+      "criterion": "All manufacturing processes controlled to 6-sigma or appropriate quality level",
+      "critical": "N",
+      "evidence_required": "Process workflows, quality control measures, SOPs, equipment calibration and maintenance, material specifications and process monitoring parameters"
+    },
+    {
+      "id": "R9-10",
+      "trl": 9,
+      "trl_definition": "TRL 9 - Actual system proven in operational environment over full range of expected conditions",
+      "category": "M",
+      "criterion": "Stable production",
+      "critical": "N",
+      "evidence_required": "Data on production processes, quality control, performance metrics and improvements ensuring stable production"
+    },
+    {
+      "id": "R9-11",
+      "trl": 9,
+      "trl_definition": "TRL 9 - Actual system proven in operational environment over full range of expected conditions",
+      "category": "P",
+      "criterion": "All documentation completed",
+      "critical": "Y",
+      "evidence_required": "Checklists, sign-off sheets or formal reports confirming all documents are prepared, reviewed and compliant"
+    }
+  ],
+  "sha256": "016dd80e057f5a16ba9ca3a3764b8c85ec1d197db0de59ae5da4414db3aa9a00"
+}
